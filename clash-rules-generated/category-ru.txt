@@ -1457,6 +1457,7 @@ payload:
   - 'DOMAIN-SUFFIX,payment.ru'
   - 'DOMAIN-SUFFIX,paywb.com'
   - 'DOMAIN-SUFFIX,paywb.ru'
+  - 'DOMAIN-SUFFIX,payzonaecom.com'
   - 'DOMAIN-SUFFIX,penza.ru'
   - 'DOMAIN-SUFFIX,perekrestok.com'
   - 'DOMAIN-SUFFIX,perekrestok.ru'
