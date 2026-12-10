@@ -205,6 +205,8 @@ payload:
   - 'DOMAIN-SUFFIX,pplx.ai'
   - 'DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com'
   - 'DOMAIN-SUFFIX,qoder.com'
+  - 'DOMAIN-SUFFIX,qwen.ai'
+  - 'DOMAIN-SUFFIX,qwenlm.ai'
   - |
     ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
   - 'DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com'
