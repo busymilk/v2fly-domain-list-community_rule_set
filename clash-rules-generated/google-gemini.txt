@@ -34,6 +34,7 @@ payload:
   - 'DOMAIN,notebooklm.googleapis.com'
   - 'DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com'
   - 'DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com'
+  - 'DOMAIN-SUFFIX,g.ai'
   - 'DOMAIN-SUFFIX,geller-pa.googleapis.com'
   - 'DOMAIN-SUFFIX,gemini.google'
   - 'DOMAIN-SUFFIX,gemini.google.com'
