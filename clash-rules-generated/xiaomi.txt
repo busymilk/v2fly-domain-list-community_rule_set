@@ -31,6 +31,8 @@ payload:
   - 'DOMAIN-SUFFIX,mifile.cn'
   - 'DOMAIN-SUFFIX,migames.com'
   - 'DOMAIN-SUFFIX,mijia.tech'
+  - 'DOMAIN-SUFFIX,mimo.mi.com'
+  - 'DOMAIN-SUFFIX,mimo.xiaomi.com'
   - 'DOMAIN-SUFFIX,mioffice.cn'
   - 'DOMAIN-SUFFIX,miot-spec.org'
   - 'DOMAIN-SUFFIX,mipay.com'
