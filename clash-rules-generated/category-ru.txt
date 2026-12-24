@@ -380,6 +380,7 @@ payload:
   - 'DOMAIN-SUFFIX,de-rtnews.com'
   - 'DOMAIN-SUFFIX,de-rtnews.net'
   - 'DOMAIN-SUFFIX,delivery-club.ru'
+  - 'DOMAIN-SUFFIX,delta-dubbing.online'
   - 'DOMAIN-SUFFIX,deltacredit.ru'
   - 'DOMAIN-SUFFIX,depository.ru'
   - 'DOMAIN-SUFFIX,derbent.ru'

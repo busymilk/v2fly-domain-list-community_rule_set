@@ -4,6 +4,7 @@ payload:
   - 'DOMAIN-SUFFIX,beeline.tv'
   - 'DOMAIN-SUFFIX,cdnvideo.ru'
   - 'DOMAIN-SUFFIX,cdnvideohub.com'
+  - 'DOMAIN-SUFFIX,delta-dubbing.online'
   - 'DOMAIN,kp-config-smart-tv.akamaized.net'
   - 'DOMAIN,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'
   - 'DOMAIN-SUFFIX,ivi.ru'
