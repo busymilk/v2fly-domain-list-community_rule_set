@@ -1,4 +1,8 @@
 payload:
+  - 'DOMAIN-SUFFIX,ads-api.tiktok.com'
+  - 'DOMAIN-SUFFIX,ads-sg.tiktok.com'
+  - 'DOMAIN-SUFFIX,ads.tiktok.com'
+  - 'DOMAIN-SUFFIX,analytics-sg.tiktok.com'
   - 'DOMAIN-SUFFIX,analytics.tiktok.com'
   - 'DOMAIN-SUFFIX,bytedapm.com'
   - 'DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com'
