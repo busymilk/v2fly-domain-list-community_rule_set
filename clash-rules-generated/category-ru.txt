@@ -2153,6 +2153,7 @@ payload:
   - 'DOMAIN-SUFFIX,vlbb.ru'
   - 'DOMAIN-SUFFIX,vlc.ru'
   - 'DOMAIN-SUFFIX,vmailru.net'
+  - 'DOMAIN-SUFFIX,vneshtbank.ru'
   - 'DOMAIN-SUFFIX,volgadmin.ru'
   - 'DOMAIN-SUFFIX,volganet.net'
   - 'DOMAIN-SUFFIX,volgoduma.ru'

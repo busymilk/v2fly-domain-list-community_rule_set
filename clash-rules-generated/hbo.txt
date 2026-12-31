@@ -5,6 +5,7 @@ payload:
   - 'DOMAIN-SUFFIX,discomax.com'
   - 'DOMAIN-SUFFIX,elpionero.es'
   - 'DOMAIN-SUFFIX,forthethrone.com'
+  - 'DOMAIN,d1mgq2hv32qvw2.cloudfront.net'
   - 'DOMAIN-SUFFIX,h264.io'
   - 'DOMAIN-SUFFIX,hbo'
   - 'DOMAIN-SUFFIX,hbo-europe.com'
