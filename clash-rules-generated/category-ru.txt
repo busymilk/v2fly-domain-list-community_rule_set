@@ -1993,6 +1993,7 @@ payload:
   - 'DOMAIN-SUFFIX,tsaritsyn.ru'
   - 'DOMAIN-SUFFIX,tsbnk.ru'
   - 'DOMAIN-SUFFIX,tsk.ru'
+  - 'DOMAIN-SUFFIX,tt.ru'
   - 'DOMAIN-SUFFIX,ttc-net.ru'
   - 'DOMAIN-SUFFIX,ttk.ru'
   - 'DOMAIN-SUFFIX,ttkdv.ru'
